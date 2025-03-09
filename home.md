@@ -31,5 +31,17 @@ Remove-Item $env:LOCALAPPDATA\nvim\.git -Recurse -Force
 </code></pre>
 </ul>
 
-<li>Abra o Neovim e o Lazy irá instalar automaticamente os plugins configurados no seu <code>laz.lua</code>.
+<li>Abra o Neovim e o Lazy irá instalar automaticamente os plugins configurados no seu <code>laz.lua</code>:<br>
+<ul>
+<li>E espere terminar a instalação
+<li>Se der erro reinicie o Neovim
+</ul>
+
+<li>Instale as dependências do LSP de Go (se estiver usando Go):
+<ul>
+<pre><code>go install golang.org/x/tools/gopls@latest
+go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest
+</pre></code>
+
+</ul>
 </ol>
