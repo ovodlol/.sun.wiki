@@ -45,3 +45,5 @@ go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest
 
 </ul>
 </ol>
+
+<a href="https://github.com/ovodlol/.sun/wiki/Plugins">Plugins</a>
