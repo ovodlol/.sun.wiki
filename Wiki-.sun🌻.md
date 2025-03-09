@@ -1,4 +1,3 @@
-<h1>Wiki do .sun🌻</h1>
 Oi esse é a pequena wiki do .sun <br>
 para começar qual é o objetivo do .sun
 <ul>
